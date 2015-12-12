@@ -34,6 +34,7 @@ The code is being maintained as a github project. You can either clone the proje
 ![Main UI](http://4.bp.blogspot.com/-LOV-QcFU8cU/VmsT2GW5g4I/AAAAAAAAClE/XGwqFSw67qI/s1600/GoSyncUI.png)
 ![Calculating usage](http://4.bp.blogspot.com/-3-ShUwjmQfE/Vmsd_NOEd5I/AAAAAAAAClU/36-gTpILsMs/s1600/GoSync-calculating.png)
 ![Calculated](http://4.bp.blogspot.com/-5EyNnYYsQBU/VmseDkiAgOI/AAAAAAAAClg/TdNHFP5_sGc/s1600/Himanshu.png)
+![About](http://2.bp.blogspot.com/-31jMY7-NocQ/VmseCGPlVGI/AAAAAAAAClY/Zq2SHwJAycw/s1600/Screenshot-About%2BGoSync.png)
 
 # A Request
 Please help in improving this project. You can send me patches at hschauhan at nulltrace dot org. If you can't write the code and you find something more or something non-functional, please create a bug on github page. I will see if I can fix that as soon as possible.
